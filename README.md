@@ -1,4 +1,5 @@
-# mostapha-bouarsaoui
+# mostapha-bouarsaoui # مصطفى بوعرصاوي | Mostapha Bouarsaoui
+باحث مستقلChercheur indépendant
 
 هندسة الأعداد الدورية والزمن الستيني
 رابط البحث: https://doi.org/10.5281/zenodo.22206161
