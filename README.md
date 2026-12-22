@@ -1,5 +1,5 @@
-# mustafa-bouarssawi
-Mustafa Bouarssawi — Algerian researcher. Research and studies on periodic numbers, sexagesimal time, numerical systems, and the “Sexagenary Century”.
+# mostapha-bouarsaoui
+
 هندسة الأعداد الدورية والزمن الستيني
 رابط البحث: https://doi.org/10.5281/zenodo.22206161
 ​نظام السقف 3
